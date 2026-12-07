@@ -377,6 +377,18 @@ class DynamicValues {
             "text": "Web Apps",
             "arr": [
                 {
+                    "title": "Agent Inbox",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/agent-inbox/icon.png",
+                    "desc": "A small web page where you and your AI agents work through items together, with folders, tabs, status lines and a plain JSON API",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/agent-inbox"
+                },
+                {
+                    "title": "Draconia",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/draconia/icon.png",
+                    "desc": "Every Draconia Malfoy (Malfoid, female Draco Malfoy) AI video on YouTube in one list. Sort by views, track what you watched, hide channels",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/draconia"
+                },
+                {
                     "title": "FirstPage",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/firstpage/icon.png",
                     "desc": "Simple browser homepage with only your own links. Add a site once and it is one click away every time, saved in your browser with no account",
@@ -586,6 +598,96 @@ class DynamicValues {
             "text": "Android Apps",
             "arr": [
                 {
+                    "title": "Bartabahok",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/bartabahok/icon.png",
+                    "desc": "AI chat app for Android where you get messages from anyone you describe, in one-to-one or group chats, using your own key for any OpenAI-compatible AI",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/bartabahok"
+                },
+                {
+                    "title": "Cut Copy Paste",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/cut-copy-paste/icon.png",
+                    "desc": "Paste anywhere on Android, even in apps and websites that block pasting. A small keyboard types your clipboard in for you, with history and snippets",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/cut-copy-paste"
+                },
+                {
+                    "title": "Daily Todos",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/daily-todos/icon.png",
+                    "desc": "Daily to-do list widget for Android. Tick off things you do every day on your home screen, and they untick themselves overnight",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/daily-todos"
+                },
+                {
+                    "title": "Fay Keyboard",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/fay-keyboard/icon.png",
+                    "desc": "Fast Bengali phonetic keyboard for Android. Type ami and get আমি, with suggestions and swipe typing. No internet permission, so your typing stays private",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/fay-keyboard"
+                },
+                {
+                    "title": "FCloud",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/fcloud/icon.png",
+                    "desc": "Back up and restore your contacts, call logs and SMS with your Google account. Free, simple, and no duplicates when you restore on a new phone",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/fcloud"
+                },
+                {
+                    "title": "Global Chats",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/global-chats/icon.png",
+                    "desc": "Anonymous chat rooms for every country. Join in one tap with no sign-up, chat privately with end-to-end encryption, public messages vanish in 24 hours",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/global-chats"
+                },
+                {
+                    "title": "GradeMate",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/grademate/icon.png",
+                    "desc": "Free GPA and CGPA calculator for students, with SSC/HSC GPA, percentage, UK degree class and more. Each method explains how it works. Offline, no ads",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/grademate"
+                },
+                {
+                    "title": "IMEI Chat",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/imei-chat/icon.png",
+                    "desc": "One global chat room with no sign-up. You are just your phone, every message shows the sender's phone brand, model and a short device ID",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/imei-chat"
+                },
+                {
+                    "title": "ListN'Launch",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/listnlaunch/icon.png",
+                    "desc": "Open any app even in ultra or maximum power saving mode. A fast floating app list with search, favourites, recent apps and widgets",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/listnlaunch"
+                },
+                {
+                    "title": "MegaMind Meditation",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/megamind-meditation/icon.png",
+                    "desc": "Simple meditation audio player. Add your own meditation or affirmation audios, repeat each one, and save them as playlists. Works offline",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/megamind-meditation"
+                },
+                {
+                    "title": "Motivator",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/motivator/icon.png",
+                    "desc": "App blocker that keeps you motivated. Block distracting apps and see your own goal and photo every time you open one",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/motivator"
+                },
+                {
+                    "title": "Notification Light",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/notification-light/icon.png",
+                    "desc": "A notification LED for phones that don't have one. Thin coloured lines show which apps have notifications while the screen is off",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/notification-light"
+                },
+                {
+                    "title": "Vision Board",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/vision-board/icon.png",
+                    "desc": "Vision board app for your goals and dreams. Make boards of photos and words, play them as a slideshow and set them as your wallpaper",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/vision-board"
+                },
+                {
+                    "title": "Mega LLM",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mega-llm/icon.png",
+                    "desc": "One AI chat app for OpenAI, Claude, Gemini, Ollama, LM Studio and any OpenAI-compatible server, with your own API keys",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/mega-llm"
+                },
+                {
+                    "title": "Remote for Claude Code",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/remote-for-claude-code/icon.png",
+                    "desc": "Control Claude Code on your computer from your Android phone. Start sessions, chat and answer permission prompts, paired with a simple desktop app",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/remote-for-claude-code"
+                },
+                {
                     "title": "Mephisto Chess",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mephisto-chess/icon.png",
                     "desc": "Offline chess app that plays against you and teaches you while you play. A teacher mode, lessons, 81 puzzles and 9 skill levels, with no ads or account",
@@ -721,6 +823,18 @@ class DynamicValues {
             "text": "Desktop Apps",
             "arr": [
                 {
+                    "title": "Mega LLM",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mega-llm/icon.png",
+                    "desc": "One AI chat app for OpenAI, Claude, Gemini, Ollama, LM Studio and any OpenAI-compatible server, with your own API keys",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/mega-llm"
+                },
+                {
+                    "title": "Remote for Claude Code",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/remote-for-claude-code/icon.png",
+                    "desc": "Control Claude Code on your computer from your Android phone. Start sessions, chat and answer permission prompts, paired with a simple desktop app",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/remote-for-claude-code"
+                },
+                {
                     "title": "Boom",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/boom/icon.png",
                     "desc": "Force quit every open app on your Mac in one click from the menu bar, or close everything and shut down. Finder and the Dock stay safe",
@@ -851,6 +965,12 @@ class DynamicValues {
             "text": "Libraries / Packages / Crates",
             "arr": [
                 {
+                    "title": "tabrider",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/tabrider-example/icon.png",
+                    "desc": "A powerful Chrome extension automation engine with Playwright-style API for browser automation",
+                    "link": "https://www.npmjs.com/package/tabrider"
+                },
+                {
                     "title": "AndroidEasySQL-Library",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953749/p32929-Portfolio/n8bozwxyx4rprc5ycc3a.svg",
                     "desc": "An Easier & Lazier approach to SQL database for Android",
@@ -968,6 +1088,12 @@ class DynamicValues {
         {
             "text": "Extensions / Plugins / Addons",
             "arr": [
+                {
+                    "title": "Mega LLM",
+                    "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mega-llm/icon.png",
+                    "desc": "One AI chat app for OpenAI, Claude, Gemini, Ollama, LM Studio and any OpenAI-compatible server, with your own API keys",
+                    "link": "https://openstore.pfay.workers.dev/app/p32929/mega-llm"
+                },
                 {
                     "title": "tabrider example",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/tabrider-example/icon.png",
