@@ -380,59 +380,59 @@ class DynamicValues {
                     "title": "Agent Inbox",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/agent-inbox/icon.png",
                     "desc": "A small web page where you and your AI agents work through items together, with folders, tabs, status lines and a plain JSON API",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/agent-inbox"
+                    "link": "https://openstore.cc.cd/app/p32929/agent-inbox"
                 },
                 {
                     "title": "Draconia",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/draconia/icon.png",
                     "desc": "Every Draconia Malfoy (Malfoid, female Draco Malfoy) AI video on YouTube in one list. Sort by views, track what you watched, hide channels",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/draconia"
+                    "link": "https://openstore.cc.cd/app/p32929/draconia"
                 },
                 {
                     "title": "FirstPage",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/firstpage/icon.png",
                     "desc": "Simple browser homepage with only your own links. Add a site once and it is one click away every time, saved in your browser with no account",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/firstpage"
+                    "link": "https://openstore.cc.cd/app/p32929/firstpage"
                 },
                 {
                     "title": "Fayaz Bin Salam Portfolio v3",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/portfolio-v3/icon.png",
                     "desc": "Free developer portfolio template with light and dark mode. Change one file to make it yours and publish it on GitHub Pages, no backend needed",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/portfolio-v3"
+                    "link": "https://openstore.cc.cd/app/p32929/portfolio-v3"
                 },
                 {
                     "title": "Fayaz Bin Salam Portfolio v2",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/portfolio-v2/icon.png",
                     "desc": "Free developer portfolio template. Fork it, put your details in one file and publish it on GitHub Pages for free, with no backend",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/portfolio-v2"
+                    "link": "https://openstore.cc.cd/app/p32929/portfolio-v2"
                 },
                 {
                     "title": "Fayaz Bin Salam Portfolio v1",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/portfolio-v1/icon.png",
                     "desc": "My very first React portfolio, a simple developer portfolio template from 2018. Kept as history. Edit five small files and publish it on GitHub Pages",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/portfolio-v1"
+                    "link": "https://openstore.cc.cd/app/p32929/portfolio-v1"
                 },
                 {
                     "title": "CodePresent",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/codepresent/icon.png",
                     "desc": "Turn code into slide presentations and narrated videos in your browser. AI drafts the deck from a GitHub repo or ZIP, and your keys stay with you",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/codepresent"
+                    "link": "https://openstore.cc.cd/app/p32929/codepresent"
                 },
                 {
                     "title": "Lantern",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/lantern/icon.png",
                     "desc": "Self-hosted Linux server dashboard. See status, CPU, memory and logs, restart services in one click, and use a terminal, all from one web page",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/lantern"
+                    "link": "https://openstore.cc.cd/app/p32929/lantern"
                 },
                 {
                     "title": "Duas",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/duas",
+                    "link": "https://openstore.cc.cd/app/p32929/duas",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953716/p32929-Portfolio/uxrwfhg48dvg4fvyulp2.png",
                     "desc": "Keep the duas you recite in one calm place, find more in trusted dua books, and read their meaning in your own language"
                 },
                 {
                     "title": "Sha1ToMd5",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/sha1tomd5",
+                    "link": "https://openstore.cc.cd/app/p32929/sha1tomd5",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953716/p32929-Portfolio/fkjurkfivkg7sekog3zd.png",
                     "desc": "A simple utility tool to convert Google Play Release APK Sha1 value to MD5 for Facebook login to work. "
                 },
@@ -440,11 +440,11 @@ class DynamicValues {
                     "title": "dobd.xyz",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759957058/p32929-Portfolio/28c88030-dee9-4b3f-b87a-47dacd6bb559.png",
                     "desc": "Best online downloader for YouTube, Facebook, Instagram, Tiktok and more",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/dobd-xyz"
+                    "link": "https://openstore.cc.cd/app/p32929/dobd-xyz"
                 },
                 {
                     "title": "s3cr3tm3",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/s3cr3tm3",
+                    "link": "https://openstore.cc.cd/app/p32929/s3cr3tm3",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953717/p32929-Portfolio/lyvlfnllm5nz2grxpy2j.png",
                     "desc": "Share secret messages secretely"
                 },
@@ -452,121 +452,121 @@ class DynamicValues {
                     "title": "OrderZesty",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759957385/p32929-Portfolio/88cadd33-42ca-4f3b-9ec0-a3776f9fffac.png",
                     "desc": "Personal chef service delivering fresh signature meals.",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/orderzesty"
+                    "link": "https://openstore.cc.cd/app/p32929/orderzesty"
                 },
                 {
                     "title": "DramaDB",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759956967/p32929-Portfolio/fa8624a5-6b99-42b7-838c-3041b914bdef.png",
                     "desc": "A serverless hobby project that lets you filter Asian drama by country, genre, status, year and popularity",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/dramadb"
+                    "link": "https://openstore.cc.cd/app/p32929/dramadb"
                 },
                 {
                     "title": "Sh0Sh0",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953720/p32929-Portfolio/vuvvkxybhvjr2xatae3c.png",
                     "desc": "A beautifully created Absolutely FREE URL shortener for everyone made using React Shadcn Firebase. ",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/sh0sh0"
+                    "link": "https://openstore.cc.cd/app/p32929/sh0sh0"
                 },
                 {
                     "title": "Github Trending",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953721/p32929-Portfolio/bq04mew5dk4xypq93m4f.png",
                     "desc": "A simple webpage that scrapes github LIVE in front of your eyes and gets the list of trending repositories",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/github-trending-repos"
+                    "link": "https://openstore.cc.cd/app/p32929/github-trending-repos"
                 },
                 {
                     "title": "BreakingMars",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953722/p32929-Portfolio/bbmiou02w0npfsol8qme.png",
                     "desc": "#1 Leading & Effortless Prospect Perceiving Platform",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/breakingmars"
+                    "link": "https://openstore.cc.cd/app/p32929/breakingmars"
                 },
                 {
                     "title": "Voomnow",
                     "desc": "Next generation audio recorder",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953723/p32929-Portfolio/igbmfmmzeqjuzrc0enru.svg",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/voomnow"
+                    "link": "https://openstore.cc.cd/app/p32929/voomnow"
                 },
                 {
                     "title": "Shajao",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953727/p32929-Portfolio/lv6ojs0usbvtvfz2ds7b.webp",
                     "desc": "Framing Happiness",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/shajao"
+                    "link": "https://openstore.cc.cd/app/p32929/shajao"
                 },
                 {
                     "title": "ChargeOnSite",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953728/p32929-Portfolio/za7co13fblvng1qcqbvs.png",
                     "desc": "Charge OnSite",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/chargeonsite"
+                    "link": "https://openstore.cc.cd/app/p32929/chargeonsite"
                 },
                 {
                     "title": "MathFinity",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953728/p32929-Portfolio/qxppp8ooaljeezda2ydh.png",
                     "desc": "A fast arithmetic game. Solve as many sums as you can before the timer runs out, then see how you did on each one",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/mathfinity"
+                    "link": "https://openstore.cc.cd/app/p32929/mathfinity"
                 },
                 {
                     "title": "Quran Flutter",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759956231/p32929-Portfolio/app_icon_pgruwb.png",
                     "desc": "Read the Quran with translations, listen to 42 reciters and memorize ayat with looped audio, free and with no ads",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/quran"
+                    "link": "https://openstore.cc.cd/app/p32929/quran"
                 },
                 {
                     "title": "Ollama Models Explorer",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759956801/p32929-Portfolio/a8efa895-afde-42e0-9a45-aba8398b6d69.png",
                     "desc": "A modern, dark-themed UI for exploring and filtering Ollama AI models",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/ollama-models-explorer"
+                    "link": "https://openstore.cc.cd/app/p32929/ollama-models-explorer"
                 },
                 {
                     "title": "Notes Offline",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759956889/p32929-Portfolio/b140a7e0-76dd-4c49-ab58-f2ff217cd1cf.png",
                     "desc": "A modern, offline-first note-taking application that works entirely in your browser",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/notes-offline"
+                    "link": "https://openstore.cc.cd/app/p32929/notes-offline"
                 },
                 {
                     "title": "ghcdn",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759957441/p32929-Portfolio/4eb265f5-4bef-449d-ad98-14de6d6b1c6e.png",
                     "desc": "A Next.js application that serves GitHub and Gist content as a CDN",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/ghcdn"
+                    "link": "https://openstore.cc.cd/app/p32929/ghcdn"
                 },
                 {
                     "title": "Instant.site",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759957834/p32929-Portfolio/Screenshot_2025-10-09_at_01-09-42_Instant.site_-_AI-Powered_Website_Generation_Platform_xmsonx.png",
                     "desc": "Transform your ideas into fully functional websites using the power of AI. No coding required, just describe what you want to build.",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/instant-site"
+                    "link": "https://openstore.cc.cd/app/p32929/instant-site"
                 },
                 {
                     "title": "AskBrain",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759958532/p32929-Portfolio/cadf4a8d-1fe6-46ce-aa40-804ccaf6d4e4.png",
                     "desc": "Intelligent Chat Companion",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/bbrain"
+                    "link": "https://openstore.cc.cd/app/p32929/bbrain"
                 },
                 {
                     "title": "openai-gemini-api-key-rotator",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759959873/p32929-Portfolio/d954bab9-ef3c-4a03-9e01-fd0c780b8bce.png",
                     "desc": "Node.js proxy server for automatic API key rotation across multiple LLM providers (OpenAI, Gemini, Groq, OpenRouter, etc.). Zero external dependencies.",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/rotato"
+                    "link": "https://openstore.cc.cd/app/p32929/rotato"
                 },
                 {
                     "title": "Artul.ai",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759996496/p32929-Portfolio/a1f58de7-2e32-49a3-ab45-1e9ceca86f6b.png",
                     "desc": "Finalcial research using the help of AI",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/artul-ai"
+                    "link": "https://openstore.cc.cd/app/p32929/artul-ai"
                 },
                 {
                     "title": "node_file_manager_server",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759997260/p32929-Portfolio/4539f4ca-8dd7-4886-9b59-06185792c4cd.png",
                     "desc": "A lightweight, self-hosted file manager with zero external dependencies",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/hopper"
+                    "link": "https://openstore.cc.cd/app/p32929/hopper"
                 },
                 {
                     "title": "CFood",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759997876/p32929-Portfolio/932f7e37-fef3-478c-9073-a1323f5f70aa.png",
                     "desc": "Browse over 10,000 nutritionally complete DIY recipes, filter by cost and diet, and turn the ones you pick into one shopping list",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/cfood"
+                    "link": "https://openstore.cc.cd/app/p32929/cfood"
                 },
                 {
                     "title": "Link in bio",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759998616/p32929-Portfolio/74ae0b2d-243f-4dda-9ef5-e3c026cb9f17.png",
                     "desc": "An elegant, single-page HTML link-in-bio, perfect for everyone",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/link-in-bio"
+                    "link": "https://openstore.cc.cd/app/p32929/link-in-bio"
                 },
                 
             ]
@@ -576,13 +576,13 @@ class DynamicValues {
             "arr": [
                 {
                     "title": "Adblock for YT",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/adblock-youtube-safari-ios",
+                    "link": "https://openstore.cc.cd/app/p32929/adblock-youtube-safari-ios",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953729/p32929-Portfolio/akip3ptlsv4hve4t8kse.webp",
                     "desc": "Removes ads from YT videos, embedded videos on third party websites and streams."
                 },
                 {
                     "title": "Al Quran by Quran Touch",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/al-quran",
+                    "link": "https://openstore.cc.cd/app/p32929/al-quran",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953730/p32929-Portfolio/vl2xlb59cr4mz1d4ex9j.webp",
                     "desc": "The most comprehensive Muslim App!"
                 },
@@ -590,7 +590,7 @@ class DynamicValues {
                     "title": "BBrain",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759959509/p32929-Portfolio/c11c7993-84c7-4694-b648-87f6f64987ac.png",
                     "desc": "all-in-one AI-powered chatbot, designed to write, learn, and create for you!",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/bbrain"
+                    "link": "https://openstore.cc.cd/app/p32929/bbrain"
                 },
             ]
         },
@@ -601,119 +601,119 @@ class DynamicValues {
                     "title": "Bartabahok",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/bartabahok/icon.png",
                     "desc": "AI chat app for Android where you get messages from anyone you describe, in one-to-one or group chats, using your own key for any OpenAI-compatible AI",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/bartabahok"
+                    "link": "https://openstore.cc.cd/app/p32929/bartabahok"
                 },
                 {
                     "title": "Cut Copy Paste",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/cut-copy-paste/icon.png",
                     "desc": "Paste anywhere on Android, even in apps and websites that block pasting. A small keyboard types your clipboard in for you, with history and snippets",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/cut-copy-paste"
+                    "link": "https://openstore.cc.cd/app/p32929/cut-copy-paste"
                 },
                 {
                     "title": "Daily Todos",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/daily-todos/icon.png",
                     "desc": "Daily to-do list widget for Android. Tick off things you do every day on your home screen, and they untick themselves overnight",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/daily-todos"
+                    "link": "https://openstore.cc.cd/app/p32929/daily-todos"
                 },
                 {
                     "title": "Fay Keyboard",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/fay-keyboard/icon.png",
                     "desc": "Fast Bengali phonetic keyboard for Android. Type ami and get আমি, with suggestions and swipe typing. No internet permission, so your typing stays private",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/fay-keyboard"
+                    "link": "https://openstore.cc.cd/app/p32929/fay-keyboard"
                 },
                 {
                     "title": "FCloud",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/fcloud/icon.png",
                     "desc": "Back up and restore your contacts, call logs and SMS with your Google account. Free, simple, and no duplicates when you restore on a new phone",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/fcloud"
+                    "link": "https://openstore.cc.cd/app/p32929/fcloud"
                 },
                 {
                     "title": "Global Chats",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/global-chats/icon.png",
                     "desc": "Anonymous chat rooms for every country. Join in one tap with no sign-up, chat privately with end-to-end encryption, public messages vanish in 24 hours",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/global-chats"
+                    "link": "https://openstore.cc.cd/app/p32929/global-chats"
                 },
                 {
                     "title": "GradeMate",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/grademate/icon.png",
                     "desc": "Free GPA and CGPA calculator for students, with SSC/HSC GPA, percentage, UK degree class and more. Each method explains how it works. Offline, no ads",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/grademate"
+                    "link": "https://openstore.cc.cd/app/p32929/grademate"
                 },
                 {
                     "title": "IMEI Chat",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/imei-chat/icon.png",
                     "desc": "One global chat room with no sign-up. You are just your phone, every message shows the sender's phone brand, model and a short device ID",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/imei-chat"
+                    "link": "https://openstore.cc.cd/app/p32929/imei-chat"
                 },
                 {
                     "title": "ListN'Launch",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/listnlaunch/icon.png",
                     "desc": "Open any app even in ultra or maximum power saving mode. A fast floating app list with search, favourites, recent apps and widgets",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/listnlaunch"
+                    "link": "https://openstore.cc.cd/app/p32929/listnlaunch"
                 },
                 {
                     "title": "MegaMind Meditation",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/megamind-meditation/icon.png",
                     "desc": "Simple meditation audio player. Add your own meditation or affirmation audios, repeat each one, and save them as playlists. Works offline",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/megamind-meditation"
+                    "link": "https://openstore.cc.cd/app/p32929/megamind-meditation"
                 },
                 {
                     "title": "Motivator",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/motivator/icon.png",
                     "desc": "App blocker that keeps you motivated. Block distracting apps and see your own goal and photo every time you open one",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/motivator"
+                    "link": "https://openstore.cc.cd/app/p32929/motivator"
                 },
                 {
                     "title": "Notification Light",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/notification-light/icon.png",
                     "desc": "A notification LED for phones that don't have one. Thin coloured lines show which apps have notifications while the screen is off",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/notification-light"
+                    "link": "https://openstore.cc.cd/app/p32929/notification-light"
                 },
                 {
                     "title": "Vision Board",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/vision-board/icon.png",
                     "desc": "Vision board app for your goals and dreams. Make boards of photos and words, play them as a slideshow and set them as your wallpaper",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/vision-board"
+                    "link": "https://openstore.cc.cd/app/p32929/vision-board"
                 },
                 {
                     "title": "Mega LLM",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mega-llm/icon.png",
                     "desc": "One AI chat app for OpenAI, Claude, Gemini, Ollama, LM Studio and any OpenAI-compatible server, with your own API keys",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/mega-llm"
+                    "link": "https://openstore.cc.cd/app/p32929/mega-llm"
                 },
                 {
                     "title": "Remote for Claude Code",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/remote-for-claude-code/icon.png",
                     "desc": "Control Claude Code on your computer from your Android phone. Start sessions, chat and answer permission prompts, paired with a simple desktop app",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/remote-for-claude-code"
+                    "link": "https://openstore.cc.cd/app/p32929/remote-for-claude-code"
                 },
                 {
                     "title": "Mephisto Chess",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mephisto-chess/icon.png",
                     "desc": "Offline chess app that plays against you and teaches you while you play. A teacher mode, lessons, 81 puzzles and 9 skill levels, with no ads or account",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/mephisto-chess"
+                    "link": "https://openstore.cc.cd/app/p32929/mephisto-chess"
                 },
                 {
                     "title": "My Workout Tracker",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/my-workout-tracker/icon.png",
                     "desc": "Free workout tracker for Android and iPhone with no paywall, no account and no internet needed. Log your sets, see your training days and watch your progress",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/my-workout-tracker"
+                    "link": "https://openstore.cc.cd/app/p32929/my-workout-tracker"
                 },
                 {
                     "title": "LET - Life Events Tracker",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/let/icon.png",
                     "desc": "Offline habit and life event tracker. Log habits, numbers and notes each day, then see your streaks, trends and patterns. Your data stays on your phone",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/let"
+                    "link": "https://openstore.cc.cd/app/p32929/let"
                 },
                 {
                     "title": "Al Quran by Quran Touch",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/al-quran",
+                    "link": "https://openstore.cc.cd/app/p32929/al-quran",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953730/p32929-Portfolio/wbqu2kumx4x1gflzyrwk.webp",
                     "desc": "The most comprehensive Muslim App!"
                 },
                 {
                     "title": "Thamao",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/thamao",
+                    "link": "https://openstore.cc.cd/app/p32929/thamao",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759959657/p32929-Portfolio/96a6581f-d8da-45d6-8f81-fbc174770011.png",
                     "desc": "বাংলাদেশে স্মার্টফোনের চুরি এবার অসম্ভব",
                 },
@@ -721,29 +721,29 @@ class DynamicValues {
                     "title": "Desplash",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953732/p32929-Portfolio/tjep6ry89lcaugkag7lc.png",
                     "desc": "Automatic Free High Quality Wallpapers powered by Unsplash.com",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/desplash"
+                    "link": "https://openstore.cc.cd/app/p32929/desplash"
                 },
                 {
                     "title": "The Great Postman",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/the-great-postman",
+                    "link": "https://openstore.cc.cd/app/p32929/the-great-postman",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953733/p32929-Portfolio/lmrghcs9ldwdh7oopndw.png",
                     "desc": "Powerful, Lightweight REST API client for Android",
                 },
                 {
                     "title": "Sleepy - Addiction Remover",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/put-phone-down",
+                    "link": "https://openstore.cc.cd/app/p32929/put-phone-down",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953733/p32929-Portfolio/w8t9tdvtahlevnct5fm3.png",
                     "desc": "The one and only EFFECTIVE addiction remover on Google Play store",
                 },
                 {
                     "title": "Best CGPA Calculator",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/cgpa-calculator",
+                    "link": "https://openstore.cc.cd/app/p32929/cgpa-calculator",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953734/p32929-Portfolio/l73jlewnduvk8trhfwhw.png",
                     "desc": "A simple yet effective CGPA Calculator for University students",
                 },
                 {
                     "title": "Buy Sell BD",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/buy-sell-bd",
+                    "link": "https://openstore.cc.cd/app/p32929/buy-sell-bd",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953735/p32929-Portfolio/unnr5vmmsj3vc01m0cis.png",
                     "desc": "A better & more reliable alternative for Bikroy.com - A marketplace app for buying-selling new/used goods",
                 },
@@ -754,49 +754,49 @@ class DynamicValues {
                 },
                 {
                     "title": "I am free",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/i-am-free",
+                    "link": "https://openstore.cc.cd/app/p32929/i-am-free",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953736/p32929-Portfolio/wjfouxqiq7opw9rikcs5.png",
                     "desc": "বেকার মুক্ত বাংলাদেশ গড়ার লক্ষ্যে - I am FREE",
                 },
                 {
                     "title": "Awesome NCTB",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/awesome-nctb",
+                    "link": "https://openstore.cc.cd/app/p32929/awesome-nctb",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953737/p32929-Portfolio/jyhb68lrsgxorjkqkwcr.png",
                     "desc": "Download NCTB Books easily and Free",
                 },
                 {
                     "title": "বৃক্ষ ( Brikkho )",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/brikkho",
+                    "link": "https://openstore.cc.cd/app/p32929/brikkho",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953737/p32929-Portfolio/lmgjxmedakpambijfiwf.png",
                     "desc": "Learn about trees in your fingertips",
                 },
                 {
                     "title": "IQQuiz",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/iqquiz",
+                    "link": "https://openstore.cc.cd/app/p32929/iqquiz",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953738/p32929-Portfolio/gfn5thxnv1sscpzzi1jb.jpg",
                     "desc": "A simple IQ game",
                 },
                 {
                     "title": "BirdsLover",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/birdslover",
+                    "link": "https://openstore.cc.cd/app/p32929/birdslover",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953739/p32929-Portfolio/zllbyinuroofovnwsemr.png",
                     "desc": "Learn about birds in your fingertips",
                 },
                 {
                     "title": "Animal Lover",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/animal-lover",
+                    "link": "https://openstore.cc.cd/app/p32929/animal-lover",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953739/p32929-Portfolio/mphgkw01iqmxbwlysbxr.png",
                     "desc": "Learn about birds in your fingertips",
                 },
                 {
                     "title": "Jibanananda Recitation (Abritti)",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/jibanananda-recitation",
+                    "link": "https://openstore.cc.cd/app/p32929/jibanananda-recitation",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953740/p32929-Portfolio/kxflwu40pru47b6tumad.jpg",
                     "desc": "50+ poems of Jibanananda Das with audio recitation",
                 },
                 {
                     "title": "MathLover (Simple, Infinite, Math game)",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/mathlover",
+                    "link": "https://openstore.cc.cd/app/p32929/mathlover",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953741/p32929-Portfolio/skcqwayohqyw0wqposbx.png",
                     "desc": "MathLover is a simple, infinite mathematical problem solving game for everyone.",
                 },
@@ -807,7 +807,7 @@ class DynamicValues {
                 },
                 {
                     "title": "BirthdayBot",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/birthdaybot",
+                    "link": "https://openstore.cc.cd/app/p32929/birthdaybot",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953742/p32929-Portfolio/m1erhymltnig4op00hov.png",
                     "desc": "Birthday wishing apps, made for individual people...",
                 },
@@ -815,7 +815,7 @@ class DynamicValues {
                     "title": "BBrain",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759959509/p32929-Portfolio/c11c7993-84c7-4694-b648-87f6f64987ac.png",
                     "desc": "all-in-one AI-powered chatbot, designed to write, learn, and create for you!",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/bbrain"
+                    "link": "https://openstore.cc.cd/app/p32929/bbrain"
                 },
             ]
         },
@@ -826,61 +826,61 @@ class DynamicValues {
                     "title": "Mega LLM",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mega-llm/icon.png",
                     "desc": "One AI chat app for OpenAI, Claude, Gemini, Ollama, LM Studio and any OpenAI-compatible server, with your own API keys",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/mega-llm"
+                    "link": "https://openstore.cc.cd/app/p32929/mega-llm"
                 },
                 {
                     "title": "Remote for Claude Code",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/remote-for-claude-code/icon.png",
                     "desc": "Control Claude Code on your computer from your Android phone. Start sessions, chat and answer permission prompts, paired with a simple desktop app",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/remote-for-claude-code"
+                    "link": "https://openstore.cc.cd/app/p32929/remote-for-claude-code"
                 },
                 {
                     "title": "Boom",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/boom/icon.png",
                     "desc": "Force quit every open app on your Mac in one click from the menu bar, or close everything and shut down. Finder and the Dock stay safe",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/boom"
+                    "link": "https://openstore.cc.cd/app/p32929/boom"
                 },
                 {
                     "title": "Oxru",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/oxru/icon.png",
                     "desc": "Lightweight code editor for the terminal or its own window, with all of a project's terminals inside it. Uses a fraction of VS Code's memory",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/oxru"
+                    "link": "https://openstore.cc.cd/app/p32929/oxru"
                 },
                 {
                     "title": "ByteBroom",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/bytebroom/icon.png",
                     "desc": "Mac disk cleaner that finds what is safe to delete, like old build folders, caches and leftover app files, and frees up space in a few clicks",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/bytebroom"
+                    "link": "https://openstore.cc.cd/app/p32929/bytebroom"
                 },
                 {
                     "title": "Roxaruu",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/roxaruu/icon.png",
                     "desc": "A keyboard-first code editor with terminals built in. Every shortcut is shown where it applies. On macOS, Windows, Linux and any browser",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/roxaruu"
+                    "link": "https://openstore.cc.cd/app/p32929/roxaruu"
                 },
                 {
                     "title": "PotatoTimer",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953743/p32929-Portfolio/lataemg2hhqzsapj6myo.ico",
                     "desc": "A pomotodo app that forces you to take a break - created using ElectronJS",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/potatotimer"
+                    "link": "https://openstore.cc.cd/app/p32929/potatotimer"
                 },
                 {
                     "title": "Pomota",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953744/p32929-Portfolio/mmfrjgsasnmxk26gocgr.png",
                     "desc": "A simple user-friendly cross-platform tauri based pomodoro timer app that forces you to take a break",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/pomota"
+                    "link": "https://openstore.cc.cd/app/p32929/pomota"
                 },
                 {
                     "title": "google calender widget",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953744/p32929-Portfolio/thx3jsstoglsftxemvsi.png",
                     "desc": "An unofficial google calendar desktop widget for Windows, Mac and Linux ",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/google-calendar-widget"
+                    "link": "https://openstore.cc.cd/app/p32929/google-calendar-widget"
                 },
                 {
                     "title": "MacJuiceMonitor",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953745/p32929-Portfolio/nixhwhleqc36jhpd3wth.png",
                     "desc": "Your essential tool for keeping track of all your Bluetooth-connected devices' battery levels, conveniently located in the macOS menu bar",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/macjuicemonitor"
+                    "link": "https://openstore.cc.cd/app/p32929/macjuicemonitor"
                 }
             ]
         },
@@ -891,55 +891,55 @@ class DynamicValues {
                     "title": "oaifai",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/oaifai/icon.png",
                     "desc": "Connect Ubuntu Server to WiFi from a simple terminal list, without NetworkManager or hand-written netplan files. Rolls back if it fails",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/oaifai"
+                    "link": "https://openstore.cc.cd/app/p32929/oaifai"
                 },
                 {
                     "title": "cccsss",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/cccsss/icon.png",
                     "desc": "Browse your Claude Code sessions in the terminal, read any of them, and resume one with the exact command. Zero dependencies",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/cccsss"
+                    "link": "https://openstore.cc.cd/app/p32929/cccsss"
                 },
                 {
                     "title": "HeartCode",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/heartcode/icon.png",
                     "desc": "Zero-dependency coding agent for your terminal. Works with any OpenAI-compatible model, free or local, and switches models when one fails",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/heartcode"
+                    "link": "https://openstore.cc.cd/app/p32929/heartcode"
                 },
                 {
                     "title": "opencc",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/opencc/icon.png",
                     "desc": "Use Claude Code with free or local models. A zero-dependency proxy that sends it to any OpenAI-compatible API and switches models when one fails",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/opencc"
+                    "link": "https://openstore.cc.cd/app/p32929/opencc"
                 },
                 {
                     "title": "Shortcut Virus Remover",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953746/p32929-Portfolio/aokzrnxlpexmy7qikw4l.png",
                     "desc": "Shortcut virus remover script for Windows",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/shortcut-virus-remover"
+                    "link": "https://openstore.cc.cd/app/p32929/shortcut-virus-remover"
                 },
                 {
                     "title": "Fay",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953747/p32929-Portfolio/gbfittv1n99ud3u4b9hp.png",
                     "desc": "A simple cross platform CLI app written in Rust to automate multiple shell ( bash or cmd ) commands",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/fay"
+                    "link": "https://openstore.cc.cd/app/p32929/fay"
                 },
                 {
                     "title": "SIIN",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953747/p32929-Portfolio/itynf13rmr9yawofgigu.png",
                     "desc": "A batch installer that downloads and installs a list of apps, written in Rust ( Kinda like Ninite )",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/siin"
+                    "link": "https://openstore.cc.cd/app/p32929/siin"
                 },
                 {
                     "title": "ccheckpoints",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759960038/p32929-Portfolio/4c40c36f-5751-4771-879a-02da5684e69b.png",
                     "desc": "A checkpoint system for Claude Code CLI that automatically tracks your coding sessions. Inspired by Cursor IDE's checkpoint feature",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/ccheckpoints"
+                    "link": "https://openstore.cc.cd/app/p32929/ccheckpoints"
                 },
                 {
                     "title": "CMDN",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759969311/p32929-Portfolio/c2f17ede-54ae-424c-aa38-e8f915bc89c7.png",
                     "desc": "A simple CLI notification tool - just run any command with cmdn command and get notified when it's done!",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/cmdn"
+                    "link": "https://openstore.cc.cd/app/p32929/cmdn"
                 },
                 
             ]
@@ -951,13 +951,13 @@ class DynamicValues {
                     "title": "Dingtone Bot",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953748/p32929-Portfolio/jynw5l2hujbprz9q4v5e.png",
                     "desc": "A bot made using Python and UIAutomator2 to automate watching ads on certain apps to get credits",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/dingtone-bot"
+                    "link": "https://openstore.cc.cd/app/p32929/dingtone-bot"
                 },
                 {
                     "title": "Indeed-Linkedin bot",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953749/p32929-Portfolio/necalptsa0wbyzwzfrwh.png",
                     "desc": "An automation bot created using playwright to automate applying jobs on Indeed and Linkedin",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/indeed-linkedin-bot"
+                    "link": "https://openstore.cc.cd/app/p32929/indeed-linkedin-bot"
                 }
             ]
         },
@@ -974,49 +974,49 @@ class DynamicValues {
                     "title": "AndroidEasySQL-Library",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953749/p32929-Portfolio/n8bozwxyx4rprc5ycc3a.svg",
                     "desc": "An Easier & Lazier approach to SQL database for Android",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/androideasysql-library"
+                    "link": "https://openstore.cc.cd/app/p32929/androideasysql-library"
                 },
                 {
                     "title": "AndroidAppLockscreen",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953753/p32929-Portfolio/p3v3uqavlmgbibk4gi5d.svg",
                     "desc": "An Easier & Lazier approach to getting runtime permission in Android ",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/androidapplockscreen"
+                    "link": "https://openstore.cc.cd/app/p32929/androidapplockscreen"
                 },
                 {
                     "title": "Manufacturer Battery Optimization",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953755/p32929-Portfolio/fnsdi6zs4luri3rn3eyz.svg",
                     "desc": "Simple helper class for Android Battery Optimization ignoring in some devices",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/manufacturer-battery-optimization"
+                    "link": "https://openstore.cc.cd/app/p32929/manufacturer-battery-optimization"
                 },
                 {
                     "title": "MyHouse Ads Android",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953757/p32929-Portfolio/e5veb7eiqkalchfv1jz4.svg",
                     "desc": "A library for cross promoting own apps within own apps - for Android",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/myhouse-ads-android"
+                    "link": "https://openstore.cc.cd/app/p32929/myhouse-ads-android"
                 },
                 {
                     "title": "House Ads 2",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953759/p32929-Portfolio/guc2wl2f1jehecdhkcub.svg",
                     "desc": "A library ( V2 ) for cross promoting own apps within own apps - for Android",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/house-ads-2"
+                    "link": "https://openstore.cc.cd/app/p32929/house-ads-2"
                 },
                 {
                     "title": "Android App Updater",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953761/p32929-Portfolio/cyijnfqkcjafqmdbx8yh.svg",
                     "desc": "A simple, Lightweight App Updater Library for Android",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/android-app-updater"
+                    "link": "https://openstore.cc.cd/app/p32929/android-app-updater"
                 },
                 {
                     "title": "Office About",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953763/p32929-Portfolio/fqf0l1opfn8yywxtw1ie.svg",
                     "desc": "A simple about screen library for Android for a Team of people",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/office-about"
+                    "link": "https://openstore.cc.cd/app/p32929/office-about"
                 },
                 {
                     "title": "MaterialOfficeAbout",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/material-office-about/icon.svg",
                     "desc": "Older Java version of Office About. A Material Design About Us screen for Android team apps, loaded from one JSON file you host",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/material-office-about"
+                    "link": "https://openstore.cc.cd/app/p32929/material-office-about"
                 },
                 {
                     "title": "Json Viewer Android",
@@ -1032,55 +1032,55 @@ class DynamicValues {
                     "title": "Fay",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953768/p32929-Portfolio/mtf6bvd8hhi0unmqa9y4.png",
                     "desc": "A simple cross platform CLI app written in Rust to automate multiple shell ( bash or cmd ) commands",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/fay"
+                    "link": "https://openstore.cc.cd/app/p32929/fay"
                 },
                 {
                     "title": "fayfetch",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953769/p32929-Portfolio/ldcqcxsrpq9ezy8t4mwu.png",
                     "desc": "A simple wrapper for Fetch",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/fayfetch"
+                    "link": "https://openstore.cc.cd/app/p32929/fayfetch"
                 },
                 {
                     "title": "fjsondb",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953769/p32929-Portfolio/wkomtfhcknwmkusxkywk.png",
                     "desc": "A fast and simple JSON database for NodeJS",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/fjsondb"
+                    "link": "https://openstore.cc.cd/app/p32929/fjsondb"
                 },
                 {
                     "title": "str_template",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953770/p32929-Portfolio/hstypwqu8smet00nejpx.png",
                     "desc": "A fast and simple string templating library, written in TypeScript ( Supports both Client side and Server side JavaScript / TypeScript )",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/str-template"
+                    "link": "https://openstore.cc.cd/app/p32929/str-template"
                 },
                 {
                     "title": "use-megamind",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953770/p32929-Portfolio/k8eik3jt572pm6gwisl2.png",
                     "desc": " A simple react hook for managing asynchronous function calls with ease on the client side ",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/use-megamind"
+                    "link": "https://openstore.cc.cd/app/p32929/use-megamind"
                 },
                 {
                     "title": "EasiestDB",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953771/p32929-Portfolio/wz0dtwh1l54flh0jw7wl.png",
                     "desc": "The Easiest and the Laziest approach to Flutter SQL Database.",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/easiestdb"
+                    "link": "https://openstore.cc.cd/app/p32929/easiestdb"
                 },
                 {
                     "title": "Simply Wifi",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953771/p32929-Portfolio/etyle21lx8fn2bx1noaj.png",
                     "desc": "A simplified version of the wifi_iot package",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/simply-wifi"
+                    "link": "https://openstore.cc.cd/app/p32929/simply-wifi"
                 },
                 {
                     "title": "audio_duration",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953772/p32929-Portfolio/plbqz7r3fvripuhztsuk.png",
                     "desc": "Just a simple flutter package to get the duration of any audio file ( like: mp3 ) in milliseconds",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/audio-duration"
+                    "link": "https://openstore.cc.cd/app/p32929/audio-duration"
                 },
                 {
                     "title": "go_easy",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759998378/p32929-Portfolio/900f80e1-ef6c-4208-99c3-9cc798f9089e.png",
                     "desc": "A custom Golang / Go compiler that makes unused variables warning instead of error to make running Go easier and faster",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/go-easy"
+                    "link": "https://openstore.cc.cd/app/p32929/go-easy"
                 },
                 
             ]
@@ -1092,37 +1092,37 @@ class DynamicValues {
                     "title": "Mega LLM",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/mega-llm/icon.png",
                     "desc": "One AI chat app for OpenAI, Claude, Gemini, Ollama, LM Studio and any OpenAI-compatible server, with your own API keys",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/mega-llm"
+                    "link": "https://openstore.cc.cd/app/p32929/mega-llm"
                 },
                 {
                     "title": "tabrider example",
                     "logo": "https://raw.githubusercontent.com/p32929/p32929_openstore/main/screenshots/tabrider-example/icon.png",
                     "desc": "Example Chrome extension for tabrider, a Playwright-style browser automation library that runs inside your extension, in your real browser",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/tabrider-example"
+                    "link": "https://openstore.cc.cd/app/p32929/tabrider-example"
                 },
                 {
                     "title": "vscode nvim leave insertmode",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953773/p32929-Portfolio/jh0hcuo6bd9b4hexr3un.png",
                     "desc": "This basic VSCode extension ensures that neovim is in normal mode switching between text editor panels.",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/vscode-nvim-leave-insertmode"
+                    "link": "https://openstore.cc.cd/app/p32929/vscode-nvim-leave-insertmode"
                 },
                 {
                     "title": "one console log",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953774/p32929-Portfolio/rghqm4bddealamuukvtg.png",
                     "desc": "A modified version of the turbo-console-log that adds only one line of console instead of multiples.",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/one-console-log"
+                    "link": "https://openstore.cc.cd/app/p32929/one-console-log"
                 },
                 {
                     "title": "Home",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953774/p32929-Portfolio/zyremw2r9kjgt19upvrw.png",
                     "desc": "A Simple homepage extension created using Shadcn, React, TypeScript, usm-redux etc ",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/home"
+                    "link": "https://openstore.cc.cd/app/p32929/home"
                 },
                 {
                     "title": "obsidotion",
                     "logo": "https://res.cloudinary.com/p32929/image/upload/v1759953776/p32929-Portfolio/x8ci9sbwrt2xqmvgneeo.svg",
                     "desc": "Asimple obsidian plugin that syncs from/to obsidian/notion ",
-                    "link": "https://openstore.pfay.workers.dev/app/p32929/obsidotion"
+                    "link": "https://openstore.cc.cd/app/p32929/obsidotion"
                 }
             ]
         }
